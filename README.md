@@ -17,6 +17,7 @@ A Lightning payment library for Nostr relays built with the khatru framework. Th
 
 - **ZBD**: Integration with ZBD's Lightning API
 - **phoenixd**: Integration with phoenixd Lightning node
+- TODO: Add CLN, LND. 
 - **Extensible**: Easy to add new providers (LNBits, Strike, Blink.sv, etc.)
 
 ## Installation
